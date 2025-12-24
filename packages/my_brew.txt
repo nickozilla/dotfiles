@@ -1,0 +1,16 @@
+cask
+exercism
+fzf
+go
+guile
+hashicorp/tap/terraform
+helm
+k9s
+minikube
+pre-commit
+python@3.10
+python@3.11
+terraform-docs
+tflint
+tfsec
+wget
